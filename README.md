@@ -1,16 +1,41 @@
-## Hi there 👋
+# 👋 Hola, soy Julieta
 
-<!--
-**julietaR29/julietaR29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudiante de programación  
+📚 En formación en desarrollo de software  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías
+
+- 💻 C++
+- 🖥️ C#
+- 🎨 Windows Forms
+- 🗄️ SQL
+- 🌐 Git & GitHub
+
+---
+
+## 📂 Proyectos destacados
+
+- 🧠 Proyecto integrador en C++  
+- 🖥️ Aplicación de escritorio con Windows Forms  
+
+---
+
+## 📚 Actualmente
+
+- Fortaleciendo lógica de programación  
+- Practicando desarrollo de aplicaciones  
+- Mejorando organización y buenas prácticas de código  
+
+---
+
+## 🎯 Objetivo
+
+Desarrollar aplicaciones funcionales y seguir adquiriendo experiencia en distintas tecnologías.
+
+---
+
+## 📫 Contacto
+
+- https://www.linkedin.com/in/julieta-rodriguez0811/
